@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "name": "devtinder",
+  "version": "1.0.0",
+  "description": "First app",
+  "main": "index.js",
+  "devDependencies": {},
+  "scripts": {
+    "start" : "node src/app.js",
+    "dev" : "nodemon src/app.js"
+  },
+  "keywords": [
+    "DevTinder"
+  ],
+  "author": "Mandar Rai A",
+  "license": "ISC"
+}
